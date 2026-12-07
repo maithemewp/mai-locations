@@ -4,7 +4,7 @@
  * Plugin Name:       Mai Locations
  * Plugin URI:        https://bizbudding.com
  * Description:       A custom post type with info/address/map fields to manage locations.
- * Version:           2.0.0
+ * Version:           2.0.1
  * Requires PHP:      8.3
  * Requires at least: 6.9
  * Author:            BizBudding
@@ -15,7 +15,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 /**
  * Main Mai_Locations_Plugin Class.
@@ -93,7 +93,7 @@ final class Mai_Locations_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_LOCATIONS_VERSION' ) ) {
-			define( 'MAI_LOCATIONS_VERSION', '2.0.0' );
+			define( 'MAI_LOCATIONS_VERSION', '2.0.1' );
 		}
 
 		// Plugin Folder Path.
@@ -218,7 +218,7 @@ final class Mai_Locations_Plugin {
 	 */
 	function updater() {
 		// Bail if plugin updater is not loaded.
-		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 			return;
 		}
 

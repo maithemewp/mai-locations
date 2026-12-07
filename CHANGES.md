@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.0.1 (12/7/26)
+* Changed: Updated the plugin updater to version 6.0.
+
 ## 2.0.0 (10/22/26)
 
 A large release. Every bug the rework found is fixed, the front-end edit form no longer publishes a location behind its owner's back, and PHP 8.3 is now the minimum.
