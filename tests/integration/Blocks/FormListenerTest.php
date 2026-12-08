@@ -452,7 +452,8 @@ final class FormListenerTest extends TestCase {
 		$post = get_post( $id );
 		$this->assertSame( 'publish', $post->post_status );
 		$this->assertSame( 'New Title', $post->post_title );
-		$this->assertSame( '<p>Desc</p>x', $post->post_excerpt );
+		// wp_kses_post() drops the script element. Since WordPress 7.2 its text goes too.
+		$this->assertSame( '<p>Desc</p>', $post->post_excerpt );
 		$this->assertSame( [ $id ], get_user_meta( $user, 'user_locations', true ) );
 
 		// Only the submission notice goes out. The "has been published" email is hooked on
