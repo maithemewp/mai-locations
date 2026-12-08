@@ -4,394 +4,394 @@ parameters:
 			message: '#^Call to function class_exists\(\) with ''Mai_Geo_Query''\|''Mai_Locations…''\|''Mai_Locations_Block…''\|''Mai_Locations_CLI''\|''Mai_Locations_Count…''\|''Mai_Locations_Map…''\|''Mai_Locations_Table…'' and false will always evaluate to false\.$#'
 			identifier: function.impossibleType
 			count: 1
-			path: ../inc/aliases.php
+			path: inc/aliases.php
 
 		-
 			message: '#^Negated boolean expression is always false\.$#'
 			identifier: booleanNot.alwaysFalse
 			count: 1
-			path: ../inc/classes/Blocks/FilterBlock.php
+			path: inc/classes/Blocks/FilterBlock.php
 
 		-
 			message: '#^Result of && is always false\.$#'
 			identifier: booleanAnd.alwaysFalse
 			count: 1
-			path: ../inc/classes/Blocks/FilterBlock.php
+			path: inc/classes/Blocks/FilterBlock.php
 
 		-
 			message: '#^Parameter \#1 \$query of method WP_HTML_Tag_Processor\:\:next_tag\(\) expects array\{tag_name\?\: string\|null, match_offset\?\: int\|null, class_name\?\: string\|null, tag_closers\?\: string\|null\}\|null, ''a'' given\.$#'
 			identifier: argument.type
 			count: 1
-			path: ../inc/classes/Blocks/FilterClearBlock.php
+			path: inc/classes/Blocks/FilterClearBlock.php
 
 		-
 			message: '#^Left side of \|\| is always false\.$#'
 			identifier: booleanOr.leftAlwaysFalse
 			count: 1
-			path: ../inc/classes/Blocks/MapBlock.php
+			path: inc/classes/Blocks/MapBlock.php
 
 		-
 			message: '#^Unable to resolve the template type T in call to function rest_sanitize_boolean$#'
 			identifier: argument.templateType
 			count: 3
-			path: ../inc/classes/Cli/CLI.php
+			path: inc/classes/Cli/CLI.php
 
 		-
 			message: '#^Callback expects 0 parameters, \$accepted_args is set to 3\.$#'
 			identifier: arguments.count
 			count: 1
-			path: ../inc/classes/Display/BlockBindings.php
+			path: inc/classes/Display/BlockBindings.php
 
 		-
 			message: '#^Unable to resolve the template type T in call to function rest_sanitize_boolean$#'
 			identifier: argument.templateType
 			count: 1
-			path: ../inc/classes/Forms/LocationForm.php
+			path: inc/classes/Forms/LocationForm.php
 
 		-
 			message: '#^Function remove_filter invoked with 4 parameters, 2\-3 required\.$#'
 			identifier: arguments.count
 			count: 3
-			path: ../inc/classes/Forms/LocationFormEdit.php
+			path: inc/classes/Forms/LocationFormEdit.php
 
 		-
 			message: '#^Action callback returns mixed but should not return anything\.$#'
 			identifier: return.void
 			count: 1
-			path: ../inc/classes/Forms/LocationFormListener.php
+			path: inc/classes/Forms/LocationFormListener.php
 
 		-
 			message: '#^Function is_account_page not found\.$#'
 			identifier: function.notFound
 			count: 1
-			path: ../inc/classes/Forms/LocationFormListener.php
+			path: inc/classes/Forms/LocationFormListener.php
 
 		-
 			message: '#^Method Mai\\Locations\\Forms\\LocationFormListener\:\:should_update\(\) should return bool\|null but empty return statement found\.$#'
 			identifier: return.empty
 			count: 1
-			path: ../inc/classes/Forms/LocationFormListener.php
+			path: inc/classes/Forms/LocationFormListener.php
 
 		-
-			message: '#^Parameter \#2 \$user_id of function get_the_author_meta expects int\|false, string given\.$#'
+			message: '#^Parameter \#2 \$user_id of function get_the_author_meta expects int\|false, ''''\|numeric\-string given\.$#'
 			identifier: argument.type
 			count: 1
-			path: ../inc/classes/Forms/LocationFormListener.php
+			path: inc/classes/Forms/LocationFormListener.php
 
 		-
 			message: '#^Function mailocations_get_address\(\) has parameter \$args with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-display.php
+			path: inc/functions-display.php
 
 		-
 			message: '#^Function mailocations_get_location_edit_form\(\) has parameter \$args with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-display.php
+			path: inc/functions-display.php
 
 		-
 			message: '#^Function mailocations_get_location_submission_form\(\) has parameter \$args with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-display.php
+			path: inc/functions-display.php
 
 		-
 			message: '#^Function mailocations_get_locations_table\(\) has parameter \$args with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-display.php
+			path: inc/functions-display.php
 
 		-
 			message: '#^Function mailocations_get_address_fields\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Function mailocations_get_country_choices\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Function mailocations_get_field_group_fields\(\) has parameter \$post_type with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Function mailocations_get_field_group_fields\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Function mailocations_get_fields\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Function mailocations_get_fields_defaults\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Function mailocations_get_fields_raw\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Function mailocations_get_fields_tabs\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Function mailocations_get_general_fields\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Function mailocations_get_state_choices\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-fields.php
+			path: inc/functions-fields.php
 
 		-
 			message: '#^Call to static method get_distance\(\) on an unknown class Mai_Geo_Query\.$#'
 			identifier: class.notFound
 			count: 1
-			path: ../inc/functions-filters.php
+			path: inc/functions-filters.php
 
 		-
 			message: '#^Function mailocations_get_filtered_query_args\(\) has parameter \$args with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-filters.php
+			path: inc/functions-filters.php
 
 		-
 			message: '#^Function mailocations_get_filtered_query_args\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-filters.php
+			path: inc/functions-filters.php
 
 		-
 			message: '#^Function mailocations_get_query_defaults\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-filters.php
+			path: inc/functions-filters.php
 
 		-
 			message: '#^Function mailocations_get_query_params\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-filters.php
+			path: inc/functions-filters.php
 
 		-
 			message: '#^Function mailocation_get_user_locations\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_create_location\(\) has parameter \$meta_args with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_create_location\(\) has parameter \$post_args with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_create_location_from_woocommerce_user\(\) has parameter \$args with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_get_address_meta_from_components\(\) has parameter \$components with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_get_address_meta_from_components\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_get_google_maps_result\(\) has parameter \$url with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_get_google_maps_result\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_get_location_post_types\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_get_location_taxonomies\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_get_location_taxonomies_underscored\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
-			message: '#^Parameter \#1 \$array \(array\{\}\|list\{0\: mixed, 1\?\: mixed, 2\?\: mixed, 3\?\: mixed, 4\?\: mixed, 5\?\: mixed\}\) to function array_filter does not contain falsy values, the array will always stay the same\.$#'
+			message: '#^Parameter \#1 \$array \(array\{\}\|list\{0\: mixed, 1\: mixed, 2\: mixed, 3\?\: mixed, 4\?\: mixed, 5\?\: mixed\}\|list\{0\: mixed, 1\?\: mixed, 2\?\: mixed, 3\?\: mixed, 4\?\: mixed\}\) to function array_filter does not contain falsy values, the array will always stay the same\.$#'
 			identifier: arrayFilter.same
 			count: 1
-			path: ../inc/functions-locations.php
+			path: inc/functions-locations.php
 
 		-
 			message: '#^Function mailocations_get_asset\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-utility.php
+			path: inc/functions-utility.php
 
 		-
 			message: '#^Function mailocations_get_current_url_clean\(\) has parameter \$get with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-utility.php
+			path: inc/functions-utility.php
 
 		-
 			message: '#^Function mailocations_get_options\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-utility.php
+			path: inc/functions-utility.php
 
 		-
 			message: '#^Function mailocations_get_options_defaults\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-utility.php
+			path: inc/functions-utility.php
 
 		-
 			message: '#^Function mailocations_get_stylesheet_link\(\) should return string but empty return statement found\.$#'
 			identifier: return.empty
 			count: 1
-			path: ../inc/functions-utility.php
+			path: inc/functions-utility.php
 
 		-
 			message: '#^Function mailocations_sanitize_options\(\) has parameter \$options with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
-			path: ../inc/functions-utility.php
+			path: inc/functions-utility.php
 
 		-
 			message: '#^Function mailocations_sanitize_options\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-utility.php
+			path: inc/functions-utility.php
 
 		-
 			message: '#^Function mailocations_get_data_from_website\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/functions-website.php
+			path: inc/functions-website.php
 
 		-
 			message: '#^Function mailocation_location_address_shortcode\(\) has parameter \$atts with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocation_location_email_shortcode\(\) has parameter \$atts with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocation_location_email_shortcode\(\) should return string but empty return statement found\.$#'
 			identifier: return.empty
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocation_location_phone_shortcode\(\) has parameter \$atts with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocation_location_phone_shortcode\(\) should return string but empty return statement found\.$#'
 			identifier: return.empty
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocation_location_place_shortcode\(\) has parameter \$atts with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocation_location_place_shortcode\(\) should return string but empty return statement found\.$#'
 			identifier: return.empty
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocation_location_table_shortcode\(\) has parameter \$atts with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocation_location_url_shortcode\(\) has parameter \$atts with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocation_location_url_shortcode\(\) should return string but empty return statement found\.$#'
 			identifier: return.empty
 			count: 1
-			path: ../inc/shortcodes.php
+			path: inc/shortcodes.php
 
 		-
 			message: '#^Function mailocations_upgrade_completed\(\) has parameter \$options with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
-			path: ../inc/upgrade.php
+			path: inc/upgrade.php
 
 		-
 			message: '#^Call to new Mai\\Locations\\Cli\\CLI\(\) on a separate line has no effect\.$#'
 			identifier: new.resultUnused
 			count: 1
-			path: ../mai-locations.php
+			path: mai-locations.php
 
 		-
 			message: '#^Inner named functions are not supported by PHPStan\. Consider refactoring to an anonymous function, class method, or a top\-level\-defined function\. See issue \#165 \(https\://github\.com/phpstan/phpstan/issues/165\) for more details\.$#'
 			identifier: function.inner
 			count: 1
-			path: ../mai-locations.php
+			path: mai-locations.php
 
 		-
 			message: '#^Static property Mai_Locations_Plugin\:\:\$instance \(Mai_Locations_Plugin\) in isset\(\) is not nullable\.$#'
 			identifier: isset.property
 			count: 1
-			path: ../mai-locations.php
+			path: mai-locations.php

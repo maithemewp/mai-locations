@@ -70,16 +70,17 @@ Test-only dependencies install into `tests/vendor/`, so the committed `vendor/` 
    composer test
    ```
 
-4. Run static analysis.
+4. Run static analysis. It needs the dev install at the root, so run it in a throwaway copy to keep the committed `vendor/` prod-only.
 
    ```
+   composer install
    composer stan
    ```
 
 Override the database with `WP_TESTS_DB_NAME`, `WP_TESTS_DB_USER`, `WP_TESTS_DB_PASS` and `WP_TESTS_DB_HOST`.
 
-PHPStan runs at level 6 against `tests/phpstan-baseline.neon`, which records the errors that existed when the harness was added. New code has to pass clean. When a fix removes a baselined error, regenerate the baseline so it cannot come back unnoticed:
+PHPStan runs at level 6 from `phpstan.neon.dist` against `phpstan-baseline.neon`, which records the errors that existed when the harness was added. New code has to pass clean. CI runs it on every push. When a fix removes a baselined error, regenerate the baseline so it cannot come back unnoticed:
 
 ```
-tests/vendor/bin/phpstan analyse --configuration tests/phpstan.neon.dist --memory-limit=1G --generate-baseline tests/phpstan-baseline.neon
+vendor/bin/phpstan analyse --memory-limit=1G --generate-baseline phpstan-baseline.neon
 ```
