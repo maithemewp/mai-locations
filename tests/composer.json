@@ -7,11 +7,7 @@
     "phpunit/phpunit": "^9.6",
     "yoast/phpunit-polyfills": "^4.0",
     "wp-phpunit/wp-phpunit": "^7.0",
-    "roots/wordpress-no-content": "^7.0",
-    "phpstan/phpstan": "^2.1",
-    "szepeviktor/phpstan-wordpress": "^2.0",
-    "php-stubs/wp-cli-stubs": "^2.11",
-    "php-stubs/acf-pro-stubs": "^6.0"
+    "roots/wordpress-no-content": "^7.0"
   },
   "autoload-dev": {
     "psr-4": {
@@ -24,6 +20,9 @@
     "sort-packages": true,
     "allow-plugins": {
       "roots/wordpress-core-installer": false
+    },
+    "platform": {
+      "php": "8.3"
     }
   }
 }
