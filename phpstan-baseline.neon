@@ -19,12 +19,6 @@ parameters:
 			path: inc/classes/Blocks/FilterBlock.php
 
 		-
-			message: '#^Parameter \#1 \$query of method WP_HTML_Tag_Processor\:\:next_tag\(\) expects array\{tag_name\?\: string\|null, match_offset\?\: int\|null, class_name\?\: string\|null, tag_closers\?\: string\|null\}\|null, ''a'' given\.$#'
-			identifier: argument.type
-			count: 1
-			path: inc/classes/Blocks/FilterClearBlock.php
-
-		-
 			message: '#^Left side of \|\| is always false\.$#'
 			identifier: booleanOr.leftAlwaysFalse
 			count: 1
@@ -73,7 +67,7 @@ parameters:
 			path: inc/classes/Forms/LocationFormListener.php
 
 		-
-			message: '#^Parameter \#2 \$user_id of function get_the_author_meta expects int\|false, ''''\|numeric\-string given\.$#'
+			message: '#^Parameter \#2 \$user_id of function get_the_author_meta expects int\|false, ''''\|decimal\-int\-string given\.$#'
 			identifier: argument.type
 			count: 1
 			path: inc/classes/Forms/LocationFormListener.php
