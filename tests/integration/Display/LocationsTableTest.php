@@ -91,9 +91,9 @@ final class LocationsTableTest extends TestCase {
 		$type = $this->register_throwaway_type( 'mlt_front_none_txt' );
 		$this->log_in();
 
-		// wp_kses_post() drops the script element. Since WordPress 7.2 its text goes too.
+		// wp_kses_post() drops the script tags. Since WordPress 7.2 their text goes too.
 		$this->assertSame(
-			'<p>None <strong>yet</strong>.</p>' . "\n",
+			'<p>None <strong>yet</strong>.' . ( is_wp_version_compatible( '7.2' ) ? '' : 'x' ) . '</p>' . "\n",
 			mailocations_get_locations_table( [ 'post_type' => $type, 'title' => '', 'no_results' => 'None <strong>yet</strong>.<script>x</script>' ] )
 		);
 	}

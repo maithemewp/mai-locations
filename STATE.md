@@ -26,7 +26,7 @@ Updated: December 8, 2026 by Claude
 
 ## Gotchas
 - The filter and address search blocks only go inside the filters block (`parent` in their `block.json`), so inserting them at the top level does nothing.
-- Tests are pinned to WordPress 7.2 and no longer pass on 7.1: two expectations follow 7.2's kses (script text removed).
+- Two tests follow kses, which keeps the text inside a removed `<script>` before WordPress 7.2 and drops it from 7.2. Their expectations check the version, so the suite passes on 7.1 and 7.2.
 - php-stubs/wordpress-stubs has no 7.2 release yet (newest v7.1.2). Move it and regenerate the baseline when it ships.
 - `vendor/composer/installed.php` is gitignored on purpose. It changes with every commit.
 - Every public name another site may call is pinned by `tests/integration/PublicApi/PublicNamesTest.php`. Drop one only as a changelogged decision.
