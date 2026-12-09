@@ -4,14 +4,14 @@ includes:
 
 parameters:
     level: 6
-    tmpDir: ../.phpunit.cache/phpstan
     paths:
-        - ../mai-locations.php
-        - ../inc
-        - ../blocks
+        - mai-locations.php
+        - inc
+        - blocks
     bootstrapFiles:
+        - vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
         # Plugin constants are define()'d inside a method at runtime, which PHPStan cannot follow.
-        - stubs/constants.php
+        - tests/stubs/constants.php
     scanFiles:
         - vendor/php-stubs/wp-cli-stubs/wp-cli-stubs.php
         - vendor/php-stubs/acf-pro-stubs/acf-pro-stubs.php
