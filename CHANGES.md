@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.2 (12/9/26)
+* Changed: Updated the phone number library to 9.0.45, with the latest phone number formats.
+* Changed: [Developers] Updated giggsey/locale to 2.10.0 and symfony/polyfill-mbstring to 1.44.1.
+* Changed: [Developers] Rebuilt the scripts and styles with `@wordpress/scripts` 37.
+* Changed: [Developers] Plugin updates no longer download development files.
+
 ## 2.0.1 (12/7/26)
 * Changed: Updated the plugin updater to version 6.0.
 
