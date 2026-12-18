@@ -1,7 +1,9 @@
 # Changelog
 
-## 2.0.3 (TBD)
+## 2.0.3 (12/18/26)
+* Changed: [Developers] Updated the build tools to @wordpress/scripts 38.
 * Fixed: On PHP older than 8.3 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+* Fixed: [Developers] The plugin now ships Composer's installed.php, so a site no longer fatals when another plugin asks Composer what is installed.
 
 ## 2.0.2 (12/9/26)
 * Changed: Updated the phone number library to 9.0.45, with the latest phone number formats.
