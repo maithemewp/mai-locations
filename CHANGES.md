@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.0.3 (TBD)
+* Fixed: On PHP older than 8.3 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+
 ## 2.0.2 (12/9/26)
 * Changed: Updated the phone number library to 9.0.45, with the latest phone number formats.
 * Changed: [Developers] Updated giggsey/locale to 2.10.0 and symfony/polyfill-mbstring to 1.44.1.
