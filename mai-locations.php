@@ -4,9 +4,10 @@
  * Plugin Name:       Mai Locations
  * Plugin URI:        https://bizbudding.com
  * Description:       A custom post type with info/address/map fields to manage locations.
- * Version:           2.0.2
+ * Version:           2.0.3
  * Requires PHP:      8.3
  * Requires at least: 6.9
+ * Tested up to:      7.2
  * Author:            BizBudding
  * Author URI:        https://bizbudding.com
  */
@@ -16,6 +17,34 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
+
+// Refuse to load on old PHP before the autoloader runs. Composer's platform
+// check throws on PHP below 8.3, which takes down the whole site, for example
+// when a database pull activates this plugin on an older host. Keep everything
+// in this file old-PHP safe.
+if ( version_compare( PHP_VERSION, '8.3', '<' ) ) {
+	// The same notice on a single site's dashboard and on the network admin.
+	$mai_locations_php_notice = function() {
+		if ( ! current_user_can( 'activate_plugins' ) ) {
+			return;
+		}
+
+		printf(
+			'<div class="notice notice-error"><p>%s</p></div>',
+			esc_html( sprintf(
+				/* translators: %s: current PHP version. */
+				__( 'Mai Locations needs PHP 8.3 or newer and is not running. This site is on PHP %s. Ask your host to upgrade.', 'mai-locations' ),
+				PHP_VERSION
+			) )
+		);
+	};
+
+	add_action( 'admin_notices', $mai_locations_php_notice );
+	add_action( 'network_admin_notices', $mai_locations_php_notice );
+	unset( $mai_locations_php_notice );
+
+	return;
+}
 
 /**
  * Main Mai_Locations_Plugin Class.
@@ -93,7 +122,7 @@ final class Mai_Locations_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_LOCATIONS_VERSION' ) ) {
-			define( 'MAI_LOCATIONS_VERSION', '2.0.2' );
+			define( 'MAI_LOCATIONS_VERSION', '2.0.3' );
 		}
 
 		// Plugin Folder Path.

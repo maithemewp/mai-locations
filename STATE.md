@@ -3,7 +3,7 @@ Updated: December 8, 2026 by Claude
 
 ## Now
 - 2.0.1 is released (PUC 6.0, December 7, 2026). 2.0.0, the namespaced rework with PHP 8.3 as the floor, shipped October 22, 2026. Its history and decisions are in `TODO.md` and `CHANGES.md`.
-- December 8, 2026, fleet "current and consistent" pass on develop (plan `~/Plugins/.agents/2026-12-07-fleet-current-plan.md`):
+- December 8, 2026, fleet "current and consistent" pass on develop:
   - @wordpress/scripts 30 to 37, rebuilt. Built JS is byte-identical. The form CSS lost its `-moz-column-count` prefix, and the `.asset.php` files are pretty-printed.
   - giggsey/libphonenumber-for-php 9.0.45, giggsey/locale 2.10.0, symfony/polyfill-mbstring 1.44.1.
   - `config.platform.php` is 8.3 in `composer.json` and `tests/composer.json`, matching Requires PHP.
