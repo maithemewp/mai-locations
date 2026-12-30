@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.4 (12/30/26)
+* Changed: [Developers] The PHP version check now uses the shared Mai plugin guard. The notice is the same.
+* Changed: [Developers] Updated giggsey/libphonenumber-for-php to 9.0.46.
+* Changed: [Developers] Updated giggsey/locale to 2.11.0.
+
 ## 2.0.3 (12/18/26)
 * Changed: [Developers] Updated dependencies.
 * Fixed: On PHP older than 8.3 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.

@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'giggsey/libphonenumber-for-php' => array(
-            'pretty_version' => '9.0.45',
-            'version' => '9.0.45.0',
-            'reference' => 'cb0c932fea59ef8c7a9b1ccbc892a41a7c7531be',
+            'pretty_version' => '9.0.46',
+            'version' => '9.0.46.0',
+            'reference' => '656d778c295d086af87171ef2055712ece453852',
             'type' => 'library',
             'install_path' => __DIR__ . '/../giggsey/libphonenumber-for-php',
             'aliases' => array(),
@@ -31,13 +31,13 @@
         'giggsey/libphonenumber-for-php-lite' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '9.0.45',
+                0 => '9.0.46',
             ),
         ),
         'giggsey/locale' => array(
-            'pretty_version' => '2.10.0',
-            'version' => '2.10.0.0',
-            'reference' => 'c13d22635eac0e51d1dcd7f09b99fd7475209a51',
+            'pretty_version' => '2.11.0',
+            'version' => '2.11.0.0',
+            'reference' => 'a1e16c0066d488ff6efe5bd335b1b21527c12a60',
             'type' => 'library',
             'install_path' => __DIR__ . '/../giggsey/locale',
             'aliases' => array(),
