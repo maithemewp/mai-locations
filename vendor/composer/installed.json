@@ -2,17 +2,17 @@
     "packages": [
         {
             "name": "giggsey/libphonenumber-for-php",
-            "version": "9.0.45",
-            "version_normalized": "9.0.45.0",
+            "version": "9.0.46",
+            "version_normalized": "9.0.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/giggsey/libphonenumber-for-php.git",
-                "reference": "cb0c932fea59ef8c7a9b1ccbc892a41a7c7531be"
+                "reference": "656d778c295d086af87171ef2055712ece453852"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/giggsey/libphonenumber-for-php/zipball/cb0c932fea59ef8c7a9b1ccbc892a41a7c7531be",
-                "reference": "cb0c932fea59ef8c7a9b1ccbc892a41a7c7531be",
+                "url": "https://api.github.com/repos/giggsey/libphonenumber-for-php/zipball/656d778c295d086af87171ef2055712ece453852",
+                "reference": "656d778c295d086af87171ef2055712ece453852",
                 "shasum": ""
             },
             "require": {
@@ -39,8 +39,8 @@
                 "symfony/filesystem": "^6.4",
                 "symfony/process": "^6.4"
             },
-            "time": "2026-12-04T12:15:06+00:00",
-            "published-time": "2026-12-04T12:17:50+00:00",
+            "time": "2026-12-21T14:12:41+00:00",
+            "published-time": "2026-12-21T14:23:25+00:00",
             "type": "library",
             "extra": {
                 "branch-alias": {
@@ -82,17 +82,17 @@
         },
         {
             "name": "giggsey/locale",
-            "version": "2.10.0",
-            "version_normalized": "2.10.0.0",
+            "version": "2.11.0",
+            "version_normalized": "2.11.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/giggsey/Locale.git",
-                "reference": "c13d22635eac0e51d1dcd7f09b99fd7475209a51"
+                "reference": "a1e16c0066d488ff6efe5bd335b1b21527c12a60"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/giggsey/Locale/zipball/c13d22635eac0e51d1dcd7f09b99fd7475209a51",
-                "reference": "c13d22635eac0e51d1dcd7f09b99fd7475209a51",
+                "url": "https://api.github.com/repos/giggsey/Locale/zipball/a1e16c0066d488ff6efe5bd335b1b21527c12a60",
+                "reference": "a1e16c0066d488ff6efe5bd335b1b21527c12a60",
                 "shasum": ""
             },
             "require": {
@@ -115,8 +115,8 @@
                 "symfony/process": "^6.4",
                 "symfony/var-exporter": "^6.4"
             },
-            "time": "2026-10-22T19:31:33+00:00",
-            "published-time": "2026-10-22T19:33:04+00:00",
+            "time": "2026-12-30T14:01:40+00:00",
+            "published-time": "2026-12-30T14:41:15+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -138,7 +138,7 @@
             "description": "Locale functions required by libphonenumber-for-php",
             "support": {
                 "issues": "https://github.com/giggsey/Locale/issues",
-                "source": "https://github.com/giggsey/Locale/tree/2.10.0"
+                "source": "https://github.com/giggsey/Locale/tree/2.11.0"
             },
             "install-path": "../giggsey/locale"
         },
