@@ -1,12 +1,6 @@
 parameters:
 	ignoreErrors:
 		-
-			message: '#^Call to function class_exists\(\) with ''Mai_Geo_Query''\|''Mai_Locations…''\|''Mai_Locations_Block…''\|''Mai_Locations_CLI''\|''Mai_Locations_Count…''\|''Mai_Locations_Map…''\|''Mai_Locations_Table…'' and false will always evaluate to false\.$#'
-			identifier: function.impossibleType
-			count: 1
-			path: inc/aliases.php
-
-		-
 			message: '#^Negated boolean expression is always false\.$#'
 			identifier: booleanNot.alwaysFalse
 			count: 1
@@ -32,7 +26,7 @@ parameters:
 
 		-
 			message: '#^Callback expects 0 parameters, \$accepted_args is set to 3\.$#'
-			identifier: arguments.count
+			identifier: phpstanWP.hookCallback.acceptedArgs
 			count: 1
 			path: inc/classes/Display/BlockBindings.php
 
@@ -50,7 +44,7 @@ parameters:
 
 		-
 			message: '#^Action callback returns mixed but should not return anything\.$#'
-			identifier: return.void
+			identifier: phpstanWP.hookCallback.actionReturnValue
 			count: 1
 			path: inc/classes/Forms/LocationFormListener.php
 
